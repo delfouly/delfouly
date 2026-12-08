@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Donia</h1>
-<h3 align="center">A passionate fullstack developer</h3>
+<h3 align="center">A developer with 8+ years of experience in software development</h3>
 
-- 👨‍💻 All my projects are available at [https://www.linkedin.com/in/donia-el-fouly-react-native/details/experience/](https://www.linkedin.com/in/donia-el-fouly-react-native/details/experience/)
+- 👨‍💻 [My professional projects](https://www.linkedin.com/in/donia-el-fouly-react-native/details/experience/](https://www.linkedin.com/in/donia-el-fouly-react-native/details/experience/))
 
-- 💬 Ask me about **Javascript**, **Typescript**, **React Native**, **ReactJS**, **NodeJS**,  **MongoDB**,  **Express**,  **Redux**
+- 💪 [My personal projects](https://yellow-inc.pages.dev/)
+
+- 📄 [My work experience](https://www.linkedin.com/in/donia-el-fouly-react-native/details/featured/](https://www.linkedin.com/in/donia-el-fouly-react-native/details/featured/))
 
 - 📫 Reach me at **donia.elfouly@gmail.com** Or **+2011 4839 8835**
-
-- 📄 Know more about my experience at [https://www.linkedin.com/in/donia-el-fouly-react-native/details/featured/](https://www.linkedin.com/in/donia-el-fouly-react-native/details/featured/)
 
 - ⚡ Fun fact **I speak 4 languages** 
 
