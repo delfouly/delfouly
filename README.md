@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Donia</h1>
 <h3 align="center">A developer with 8+ years of experience in software development</h3>
 
-- 👨‍💻 [My professional projects](https://www.linkedin.com/in/donia-el-fouly-react-native/details/experience/](https://www.linkedin.com/in/donia-el-fouly-react-native/details/experience/))
+- 👨‍💻 [My professional projects](https://www.linkedin.com/in/donia-el-fouly-react-native/details/experience/)
 
 - 💪 [My personal projects](https://yellow-inc.pages.dev/)
 
